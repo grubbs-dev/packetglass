@@ -65,6 +65,15 @@ Linux is the initial primary platform. Other platforms are not currently support
 
 PacketGlass does not modify network configuration. It observes local networking information and optional packet metadata.
 
+## Relationship to the Network HUD
+
+PacketGlass is a standalone local observability component, not the source of
+truth for GrubbsNet, BLACKSITE, or LEVIATHAN. Its dashboard and exports must
+not be interpreted as proof of Tailscale connectivity, LEVIATHAN reachability,
+or a commissioned production topology. Any future Network HUD integration
+requires an explicitly reviewed monitoring design and a separate evidence
+source.
+
 ## Development
 
 ```sh
